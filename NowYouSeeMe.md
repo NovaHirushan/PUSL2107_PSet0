@@ -14,5 +14,5 @@ This project incorporates 3D digital assets under CC licensing in accordance wit
    - **Source:** https://skfb.ly/pNosu
    - **License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
 
-**Your Pal,**
+**Your Pal,** <br>
 **NH.**
