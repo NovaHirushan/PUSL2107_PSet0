@@ -15,5 +15,5 @@ This project incorporates 3D digital assets under CC licensing in accordance wit
    - **License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
 
 **Your Pal,** <br>
-**NH.**
+**NH.** <br>
 https://novahirushan.netlify.app/
