@@ -1,6 +1,6 @@
 ## Asset Attributions & Copyright Compliance
 
-This project incorporates 3D digital assets under CC licensing in accordance with our college academic integrity policies:
+This project incorporates 3D digital assets under CC licensing in accordance with our college academic integrity policies: <br>
 
 1. **Astronaut Kid**
    - **Title:** Little Astronaut
